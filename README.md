@@ -44,3 +44,19 @@ Marco Movie → 设置 → 搜索与数据 → 备份还原 → 先备份。**�
 2. 把 `marco-movie-config-ios.json` 传到手机上（微信文件传输、夸克、AirDrop 都行）。
 3. 打开 Marco Movie → 首页欢迎卡片（或设置里的导入配置）→ 选择本地 JSON 配置文件 → 选这个文件。
 4. 右侧「网盘」扫码登录夸克，再搜片。
+
+---
+
+# 安卓版（手机 / 平板）：`marco-movie-config-android.json`
+
+## 和 Windows 版的关系
+- **内容和 Windows 版完全一样**：15 个源 + 8 条解析 + 同一个 spider jar。安卓原生跑 jar 蜘蛛，夸克线和电脑上一样能用。
+- 安卓手机最新版 0.7.11（2026-12-02 发布）。
+
+## 导入（安卓）
+1. 先在 App 里备份你现在的配置（设置 → 备份还原 → 备份）。
+2. 直接在 App 里粘贴订阅地址：`https://raw.githubusercontent.com/heyinglin1/marco-movie-config/main/marco-movie-config-android.json`，或者把文件传到安卓设备上本地导入。
+3. 右侧「网盘」扫码登录夸克，再搜片。
+
+## 注意
+- iOS 上夸克播放报 HTTP 400 是 iOS 端 App 自带解析的问题（2026-12-06 实测：电脑 Windows 没问题、iPhone 400），安卓走 jar 蜘蛛，不走 iOS 那条路。
