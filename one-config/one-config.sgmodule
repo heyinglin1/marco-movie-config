@@ -1,0 +1,8 @@
+#!name=One Config Redirect
+#!desc=Redirect One gist config to self-hosted mirror
+
+[URL Rewrite]
+^https://gist\.githubusercontent\.com/ios151/17454c8d4caf1f813735e87710e4f24c/raw/one-config\.json https://raw.githubusercontent.com/heyinglin1/marco-movie-config/main/one-config/one-config.json 302
+
+[MITM]
+hostname = %APPEND% gist.githubusercontent.com
