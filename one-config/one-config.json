@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "notice": "12.10公告:\n会员已经恢复了",
+  "update": {
+    "version": "2.0.1",
+    "build": 25,
+    "url": "https://github.com/ios151/One-releases/releases/latest",
+    "notes": "改进:去掉直播入口"
+  },
+  "hosts": [
+    "https://api.2b37894.com",
+    "https://api.3459381.com",
+    "https://api.35a46dd.com",
+    "https://api.43b8477.com",
+    "https://api.5ce3771.com",
+    "https://api.61c76a0.com",
+    "https://api.632d809.com",
+    "https://api.em1oifd0.com",
+    "https://api.j7y675.com"
+  ],
+  "prefixes": [],
+  "paths": {},
+  "crypto": {},
+  "media": {},
+  "officialBundles": []
+}
